@@ -1,0 +1,18 @@
+# Yerel veritabanı bilgileri (şifre içerir) — ASLA yüklenmez
+config/config.local.php
+
+# Kullanıcıların yüklediği dosyalar (klasör korunur, içerik yüklenmez)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# Şifre notları, rapor taslakları, yedekler
+*.txt
+*.log
+*.bak
+*.docx
+Proje_Teslim_Raporu*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
